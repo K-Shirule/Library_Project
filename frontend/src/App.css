@@ -1,0 +1,51 @@
+/*mostly for text and some favorite colors, most of styling was done using clasname/inline styling*/
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap');
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  background: #f5f7a9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+::-webkit-scrollbar{
+  width: 12px;
+}
+::-webkit-scrollbar-track{
+  background: rgb(255, 255, 255)
+}
+::-webkit-scrollbar-thumb{
+  @apply bg-gradient-to-b from-myBlue to-myPurple rounded-full
+}
+.swiper-slide img {
+  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-button-prev {
+  display: none !important;
+}
+.swiper-button-next{
+  @apply bg-BG p-5 rounded-full z-50 shadow-md
+}
+
+.swiper-button-prev:after, .swiper-button-next:after{
+  font-size: 16px !important;
+}
+
+.button {
+  @apply bg-blue-600 text-white px-5 py-1 rounded-md text-base font-exo
+  hover:bg-blue-800 hover:text-white transition-all duration-200 cursor-pointer
+}
+
+.html{
+ scroll-behavior: smooth;
+}
